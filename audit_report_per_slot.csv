@@ -1,0 +1,115 @@
+﻿stage,grade_id,grade,subject,term,academic_year,verified_books,units_with_content,lessons_with_explanation,interactive_mind_maps,question_banks,status,reason
+prep,prep-1,الأول الإعدادي,اللغة العربية,1,2026/2027,0,0,0,0,0,pending_source,No verified external source fetched/confirmed in isolated execution environment
+prep,prep-1,الأول الإعدادي,اللغة العربية,2,2026/2027,0,0,0,0,0,pending_source,No verified external source fetched/confirmed in isolated execution environment
+prep,prep-1,الأول الإعدادي,اللغة الإنجليزية,1,2026/2027,0,0,0,0,0,pending_source,No verified external source fetched/confirmed in isolated execution environment
+prep,prep-1,الأول الإعدادي,اللغة الإنجليزية,2,2026/2027,0,0,0,0,0,pending_source,No verified external source fetched/confirmed in isolated execution environment
+prep,prep-1,الأول الإعدادي,الرياضيات,1,2026/2027,0,0,0,0,0,pending_source,No verified external source fetched/confirmed in isolated execution environment
+prep,prep-1,الأول الإعدادي,الرياضيات,2,2026/2027,0,0,0,0,0,pending_source,No verified external source fetched/confirmed in isolated execution environment
+prep,prep-1,الأول الإعدادي,العلوم,1,2026/2027,0,0,0,0,0,pending_source,No verified external source fetched/confirmed in isolated execution environment
+prep,prep-1,الأول الإعدادي,العلوم,2,2026/2027,0,0,0,0,0,pending_source,No verified external source fetched/confirmed in isolated execution environment
+prep,prep-1,الأول الإعدادي,الدراسات الاجتماعية,1,2026/2027,0,0,0,0,0,pending_source,No verified external source fetched/confirmed in isolated execution environment
+prep,prep-1,الأول الإعدادي,الدراسات الاجتماعية,2,2026/2027,0,0,0,0,0,pending_source,No verified external source fetched/confirmed in isolated execution environment
+prep,prep-1,الأول الإعدادي,التربية الدينية,1,2026/2027,0,0,0,0,0,pending_source,No verified external source fetched/confirmed in isolated execution environment
+prep,prep-1,الأول الإعدادي,التربية الدينية,2,2026/2027,0,0,0,0,0,pending_source,No verified external source fetched/confirmed in isolated execution environment
+prep,prep-1,الأول الإعدادي,تكنولوجيا المعلومات والاتصالات,1,2026/2027,0,0,0,0,0,pending_source,No verified external source fetched/confirmed in isolated execution environment
+prep,prep-1,الأول الإعدادي,تكنولوجيا المعلومات والاتصالات,2,2026/2027,0,0,0,0,0,pending_source,No verified external source fetched/confirmed in isolated execution environment
+prep,prep-2,الثاني الإعدادي,اللغة العربية,1,2026/2027,0,0,0,0,0,pending_source,No verified external source fetched/confirmed in isolated execution environment
+prep,prep-2,الثاني الإعدادي,اللغة العربية,2,2026/2027,0,0,0,0,0,pending_source,No verified external source fetched/confirmed in isolated execution environment
+prep,prep-2,الثاني الإعدادي,اللغة الإنجليزية,1,2026/2027,0,0,0,0,0,pending_source,No verified external source fetched/confirmed in isolated execution environment
+prep,prep-2,الثاني الإعدادي,اللغة الإنجليزية,2,2026/2027,0,0,0,0,0,pending_source,No verified external source fetched/confirmed in isolated execution environment
+prep,prep-2,الثاني الإعدادي,الرياضيات,1,2026/2027,0,0,0,0,0,pending_source,No verified external source fetched/confirmed in isolated execution environment
+prep,prep-2,الثاني الإعدادي,الرياضيات,2,2026/2027,0,0,0,0,0,pending_source,No verified external source fetched/confirmed in isolated execution environment
+prep,prep-2,الثاني الإعدادي,العلوم,1,2026/2027,0,0,0,0,0,pending_source,No verified external source fetched/confirmed in isolated execution environment
+prep,prep-2,الثاني الإعدادي,العلوم,2,2026/2027,0,0,0,0,0,pending_source,No verified external source fetched/confirmed in isolated execution environment
+prep,prep-2,الثاني الإعدادي,الدراسات الاجتماعية,1,2026/2027,0,0,0,0,0,pending_source,No verified external source fetched/confirmed in isolated execution environment
+prep,prep-2,الثاني الإعدادي,الدراسات الاجتماعية,2,2026/2027,0,0,0,0,0,pending_source,No verified external source fetched/confirmed in isolated execution environment
+prep,prep-2,الثاني الإعدادي,التربية الدينية,1,2026/2027,0,0,0,0,0,pending_source,No verified external source fetched/confirmed in isolated execution environment
+prep,prep-2,الثاني الإعدادي,التربية الدينية,2,2026/2027,0,0,0,0,0,pending_source,No verified external source fetched/confirmed in isolated execution environment
+prep,prep-2,الثاني الإعدادي,تكنولوجيا المعلومات والاتصالات,1,2026/2027,0,0,0,0,0,pending_source,No verified external source fetched/confirmed in isolated execution environment
+prep,prep-2,الثاني الإعدادي,تكنولوجيا المعلومات والاتصالات,2,2026/2027,0,0,0,0,0,pending_source,No verified external source fetched/confirmed in isolated execution environment
+prep,prep-3,الثالث الإعدادي,اللغة العربية,1,2026/2027,0,0,0,0,0,pending_source,No verified external source fetched/confirmed in isolated execution environment
+prep,prep-3,الثالث الإعدادي,اللغة العربية,2,2026/2027,0,0,0,0,0,pending_source,No verified external source fetched/confirmed in isolated execution environment
+prep,prep-3,الثالث الإعدادي,اللغة الإنجليزية,1,2026/2027,0,0,0,0,0,pending_source,No verified external source fetched/confirmed in isolated execution environment
+prep,prep-3,الثالث الإعدادي,اللغة الإنجليزية,2,2026/2027,0,0,0,0,0,pending_source,No verified external source fetched/confirmed in isolated execution environment
+prep,prep-3,الثالث الإعدادي,الرياضيات,1,2026/2027,0,0,0,0,0,pending_source,No verified external source fetched/confirmed in isolated execution environment
+prep,prep-3,الثالث الإعدادي,الرياضيات,2,2026/2027,0,0,0,0,0,pending_source,No verified external source fetched/confirmed in isolated execution environment
+prep,prep-3,الثالث الإعدادي,العلوم,1,2026/2027,0,0,0,0,0,pending_source,No verified external source fetched/confirmed in isolated execution environment
+prep,prep-3,الثالث الإعدادي,العلوم,2,2026/2027,0,0,0,0,0,pending_source,No verified external source fetched/confirmed in isolated execution environment
+prep,prep-3,الثالث الإعدادي,الدراسات الاجتماعية,1,2026/2027,0,0,0,0,0,pending_source,No verified external source fetched/confirmed in isolated execution environment
+prep,prep-3,الثالث الإعدادي,الدراسات الاجتماعية,2,2026/2027,0,0,0,0,0,pending_source,No verified external source fetched/confirmed in isolated execution environment
+prep,prep-3,الثالث الإعدادي,التربية الدينية,1,2026/2027,0,0,0,0,0,pending_source,No verified external source fetched/confirmed in isolated execution environment
+prep,prep-3,الثالث الإعدادي,التربية الدينية,2,2026/2027,0,0,0,0,0,pending_source,No verified external source fetched/confirmed in isolated execution environment
+prep,prep-3,الثالث الإعدادي,تكنولوجيا المعلومات والاتصالات,1,2026/2027,0,0,0,0,0,pending_source,No verified external source fetched/confirmed in isolated execution environment
+prep,prep-3,الثالث الإعدادي,تكنولوجيا المعلومات والاتصالات,2,2026/2027,0,0,0,0,0,pending_source,No verified external source fetched/confirmed in isolated execution environment
+secondary,sec-1,الأول الثانوي,اللغة العربية,1,2026/2027,0,0,0,0,0,pending_source,No verified external source fetched/confirmed in isolated execution environment
+secondary,sec-1,الأول الثانوي,اللغة العربية,2,2026/2027,0,0,0,0,0,pending_source,No verified external source fetched/confirmed in isolated execution environment
+secondary,sec-1,الأول الثانوي,اللغة الإنجليزية,1,2026/2027,0,0,0,0,0,pending_source,No verified external source fetched/confirmed in isolated execution environment
+secondary,sec-1,الأول الثانوي,اللغة الإنجليزية,2,2026/2027,0,0,0,0,0,pending_source,No verified external source fetched/confirmed in isolated execution environment
+secondary,sec-1,الأول الثانوي,لغة أجنبية ثانية,1,2026/2027,0,0,0,0,0,pending_source,No verified external source fetched/confirmed in isolated execution environment
+secondary,sec-1,الأول الثانوي,لغة أجنبية ثانية,2,2026/2027,0,0,0,0,0,pending_source,No verified external source fetched/confirmed in isolated execution environment
+secondary,sec-1,الأول الثانوي,الرياضيات,1,2026/2027,0,0,0,0,0,pending_source,No verified external source fetched/confirmed in isolated execution environment
+secondary,sec-1,الأول الثانوي,الرياضيات,2,2026/2027,0,0,0,0,0,pending_source,No verified external source fetched/confirmed in isolated execution environment
+secondary,sec-1,الأول الثانوي,الفيزياء,1,2026/2027,0,0,0,0,0,pending_source,No verified external source fetched/confirmed in isolated execution environment
+secondary,sec-1,الأول الثانوي,الفيزياء,2,2026/2027,0,0,0,0,0,pending_source,No verified external source fetched/confirmed in isolated execution environment
+secondary,sec-1,الأول الثانوي,الكيمياء,1,2026/2027,0,0,0,0,0,pending_source,No verified external source fetched/confirmed in isolated execution environment
+secondary,sec-1,الأول الثانوي,الكيمياء,2,2026/2027,0,0,0,0,0,pending_source,No verified external source fetched/confirmed in isolated execution environment
+secondary,sec-1,الأول الثانوي,الأحياء,1,2026/2027,0,0,0,0,0,pending_source,No verified external source fetched/confirmed in isolated execution environment
+secondary,sec-1,الأول الثانوي,الأحياء,2,2026/2027,0,0,0,0,0,pending_source,No verified external source fetched/confirmed in isolated execution environment
+secondary,sec-1,الأول الثانوي,التاريخ,1,2026/2027,0,0,0,0,0,pending_source,No verified external source fetched/confirmed in isolated execution environment
+secondary,sec-1,الأول الثانوي,التاريخ,2,2026/2027,0,0,0,0,0,pending_source,No verified external source fetched/confirmed in isolated execution environment
+secondary,sec-1,الأول الثانوي,الجغرافيا,1,2026/2027,0,0,0,0,0,pending_source,No verified external source fetched/confirmed in isolated execution environment
+secondary,sec-1,الأول الثانوي,الجغرافيا,2,2026/2027,0,0,0,0,0,pending_source,No verified external source fetched/confirmed in isolated execution environment
+secondary,sec-1,الأول الثانوي,الفلسفة والمنطق,1,2026/2027,0,0,0,0,0,pending_source,No verified external source fetched/confirmed in isolated execution environment
+secondary,sec-1,الأول الثانوي,الفلسفة والمنطق,2,2026/2027,0,0,0,0,0,pending_source,No verified external source fetched/confirmed in isolated execution environment
+secondary,sec-1,الأول الثانوي,علم النفس والاجتماع,1,2026/2027,0,0,0,0,0,pending_source,No verified external source fetched/confirmed in isolated execution environment
+secondary,sec-1,الأول الثانوي,علم النفس والاجتماع,2,2026/2027,0,0,0,0,0,pending_source,No verified external source fetched/confirmed in isolated execution environment
+secondary,sec-1,الأول الثانوي,التربية الدينية,1,2026/2027,0,0,0,0,0,pending_source,No verified external source fetched/confirmed in isolated execution environment
+secondary,sec-1,الأول الثانوي,التربية الدينية,2,2026/2027,0,0,0,0,0,pending_source,No verified external source fetched/confirmed in isolated execution environment
+secondary,sec-2,الثاني الثانوي,اللغة العربية,1,2026/2027,0,0,0,0,0,pending_source,No verified external source fetched/confirmed in isolated execution environment
+secondary,sec-2,الثاني الثانوي,اللغة العربية,2,2026/2027,0,0,0,0,0,pending_source,No verified external source fetched/confirmed in isolated execution environment
+secondary,sec-2,الثاني الثانوي,اللغة الإنجليزية,1,2026/2027,0,0,0,0,0,pending_source,No verified external source fetched/confirmed in isolated execution environment
+secondary,sec-2,الثاني الثانوي,اللغة الإنجليزية,2,2026/2027,0,0,0,0,0,pending_source,No verified external source fetched/confirmed in isolated execution environment
+secondary,sec-2,الثاني الثانوي,لغة أجنبية ثانية,1,2026/2027,0,0,0,0,0,pending_source,No verified external source fetched/confirmed in isolated execution environment
+secondary,sec-2,الثاني الثانوي,لغة أجنبية ثانية,2,2026/2027,0,0,0,0,0,pending_source,No verified external source fetched/confirmed in isolated execution environment
+secondary,sec-2,الثاني الثانوي,الرياضيات,1,2026/2027,0,0,0,0,0,pending_source,No verified external source fetched/confirmed in isolated execution environment
+secondary,sec-2,الثاني الثانوي,الرياضيات,2,2026/2027,0,0,0,0,0,pending_source,No verified external source fetched/confirmed in isolated execution environment
+secondary,sec-2,الثاني الثانوي,الفيزياء,1,2026/2027,0,0,0,0,0,pending_source,No verified external source fetched/confirmed in isolated execution environment
+secondary,sec-2,الثاني الثانوي,الفيزياء,2,2026/2027,0,0,0,0,0,pending_source,No verified external source fetched/confirmed in isolated execution environment
+secondary,sec-2,الثاني الثانوي,الكيمياء,1,2026/2027,0,0,0,0,0,pending_source,No verified external source fetched/confirmed in isolated execution environment
+secondary,sec-2,الثاني الثانوي,الكيمياء,2,2026/2027,0,0,0,0,0,pending_source,No verified external source fetched/confirmed in isolated execution environment
+secondary,sec-2,الثاني الثانوي,الأحياء,1,2026/2027,0,0,0,0,0,pending_source,No verified external source fetched/confirmed in isolated execution environment
+secondary,sec-2,الثاني الثانوي,الأحياء,2,2026/2027,0,0,0,0,0,pending_source,No verified external source fetched/confirmed in isolated execution environment
+secondary,sec-2,الثاني الثانوي,التاريخ,1,2026/2027,0,0,0,0,0,pending_source,No verified external source fetched/confirmed in isolated execution environment
+secondary,sec-2,الثاني الثانوي,التاريخ,2,2026/2027,0,0,0,0,0,pending_source,No verified external source fetched/confirmed in isolated execution environment
+secondary,sec-2,الثاني الثانوي,الجغرافيا,1,2026/2027,0,0,0,0,0,pending_source,No verified external source fetched/confirmed in isolated execution environment
+secondary,sec-2,الثاني الثانوي,الجغرافيا,2,2026/2027,0,0,0,0,0,pending_source,No verified external source fetched/confirmed in isolated execution environment
+secondary,sec-2,الثاني الثانوي,الفلسفة والمنطق,1,2026/2027,0,0,0,0,0,pending_source,No verified external source fetched/confirmed in isolated execution environment
+secondary,sec-2,الثاني الثانوي,الفلسفة والمنطق,2,2026/2027,0,0,0,0,0,pending_source,No verified external source fetched/confirmed in isolated execution environment
+secondary,sec-2,الثاني الثانوي,علم النفس والاجتماع,1,2026/2027,0,0,0,0,0,pending_source,No verified external source fetched/confirmed in isolated execution environment
+secondary,sec-2,الثاني الثانوي,علم النفس والاجتماع,2,2026/2027,0,0,0,0,0,pending_source,No verified external source fetched/confirmed in isolated execution environment
+secondary,sec-2,الثاني الثانوي,التربية الدينية,1,2026/2027,0,0,0,0,0,pending_source,No verified external source fetched/confirmed in isolated execution environment
+secondary,sec-2,الثاني الثانوي,التربية الدينية,2,2026/2027,0,0,0,0,0,pending_source,No verified external source fetched/confirmed in isolated execution environment
+secondary,sec-3,الثالث الثانوي,اللغة العربية,1,2026/2027,0,0,0,0,0,pending_source,No verified external source fetched/confirmed in isolated execution environment
+secondary,sec-3,الثالث الثانوي,اللغة العربية,2,2026/2027,0,0,0,0,0,pending_source,No verified external source fetched/confirmed in isolated execution environment
+secondary,sec-3,الثالث الثانوي,اللغة الإنجليزية,1,2026/2027,0,0,0,0,0,pending_source,No verified external source fetched/confirmed in isolated execution environment
+secondary,sec-3,الثالث الثانوي,اللغة الإنجليزية,2,2026/2027,0,0,0,0,0,pending_source,No verified external source fetched/confirmed in isolated execution environment
+secondary,sec-3,الثالث الثانوي,لغة أجنبية ثانية,1,2026/2027,0,0,0,0,0,pending_source,No verified external source fetched/confirmed in isolated execution environment
+secondary,sec-3,الثالث الثانوي,لغة أجنبية ثانية,2,2026/2027,0,0,0,0,0,pending_source,No verified external source fetched/confirmed in isolated execution environment
+secondary,sec-3,الثالث الثانوي,الرياضيات,1,2026/2027,0,0,0,0,0,pending_source,No verified external source fetched/confirmed in isolated execution environment
+secondary,sec-3,الثالث الثانوي,الرياضيات,2,2026/2027,0,0,0,0,0,pending_source,No verified external source fetched/confirmed in isolated execution environment
+secondary,sec-3,الثالث الثانوي,الفيزياء,1,2026/2027,0,0,0,0,0,pending_source,No verified external source fetched/confirmed in isolated execution environment
+secondary,sec-3,الثالث الثانوي,الفيزياء,2,2026/2027,0,0,0,0,0,pending_source,No verified external source fetched/confirmed in isolated execution environment
+secondary,sec-3,الثالث الثانوي,الكيمياء,1,2026/2027,0,0,0,0,0,pending_source,No verified external source fetched/confirmed in isolated execution environment
+secondary,sec-3,الثالث الثانوي,الكيمياء,2,2026/2027,0,0,0,0,0,pending_source,No verified external source fetched/confirmed in isolated execution environment
+secondary,sec-3,الثالث الثانوي,الأحياء,1,2026/2027,0,0,0,0,0,pending_source,No verified external source fetched/confirmed in isolated execution environment
+secondary,sec-3,الثالث الثانوي,الأحياء,2,2026/2027,0,0,0,0,0,pending_source,No verified external source fetched/confirmed in isolated execution environment
+secondary,sec-3,الثالث الثانوي,التاريخ,1,2026/2027,0,0,0,0,0,pending_source,No verified external source fetched/confirmed in isolated execution environment
+secondary,sec-3,الثالث الثانوي,التاريخ,2,2026/2027,0,0,0,0,0,pending_source,No verified external source fetched/confirmed in isolated execution environment
+secondary,sec-3,الثالث الثانوي,الجغرافيا,1,2026/2027,0,0,0,0,0,pending_source,No verified external source fetched/confirmed in isolated execution environment
+secondary,sec-3,الثالث الثانوي,الجغرافيا,2,2026/2027,0,0,0,0,0,pending_source,No verified external source fetched/confirmed in isolated execution environment
+secondary,sec-3,الثالث الثانوي,الفلسفة والمنطق,1,2026/2027,0,0,0,0,0,pending_source,No verified external source fetched/confirmed in isolated execution environment
+secondary,sec-3,الثالث الثانوي,الفلسفة والمنطق,2,2026/2027,0,0,0,0,0,pending_source,No verified external source fetched/confirmed in isolated execution environment
+secondary,sec-3,الثالث الثانوي,علم النفس والاجتماع,1,2026/2027,0,0,0,0,0,pending_source,No verified external source fetched/confirmed in isolated execution environment
+secondary,sec-3,الثالث الثانوي,علم النفس والاجتماع,2,2026/2027,0,0,0,0,0,pending_source,No verified external source fetched/confirmed in isolated execution environment
+secondary,sec-3,الثالث الثانوي,التربية الدينية,1,2026/2027,0,0,0,0,0,pending_source,No verified external source fetched/confirmed in isolated execution environment
+secondary,sec-3,الثالث الثانوي,التربية الدينية,2,2026/2027,0,0,0,0,0,pending_source,No verified external source fetched/confirmed in isolated execution environment

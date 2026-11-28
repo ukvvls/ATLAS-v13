@@ -1,0 +1,623 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>ATLAS X+ — منصة التعليم الذكي والخرائط الذهنية</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-accent="crimson">
+  <!-- Ambient Liquid Glass Lighting -->
+  <div class="ambient-layer" aria-hidden="true"><span class="ambient-orb orb-one"></span><span class="ambient-orb orb-two"></span><span class="ambient-orb orb-three"></span><span class="ambient-grain"></span></div>
+
+  <!-- Top Bar -->
+  <header class="top-header">
+    <div class="brand-group">
+      <div class="glass-mark">A</div>
+      <div>
+        <span class="brand-title">ATLAS <small>X+</small></span>
+        <span class="brand-sub">LIQUID GLASS LESSON &amp; MIND MAP ENGINE</span>
+      </div>
+    </div>
+
+    <div class="header-controls">
+      <div class="accent-swatches" role="group" aria-label="لون الإضاءة">
+        <button class="swatch" data-accent="gold" title="ذهبي"></button>
+        <button class="swatch selected" data-accent="crimson" title="أحمر داكن"></button>
+        <button class="swatch" data-accent="navy" title="أزرق داكن"></button>
+        <button class="swatch" data-accent="emerald" title="أخضر داكن"></button>
+        <button class="swatch" data-accent="rose" title="وردي"></button>
+      </div>
+      <button type="button" class="glass-chip-btn admin-trigger-btn" id="openAdminGateBtn" title="صفحة الأدمن المحمية">الأدمن</button>
+      <button type="button" class="glass-chip-btn" id="langBtn">EN</button>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="viewport">
+    <!-- DASHBOARD -->
+    <section id="page-dashboard" class="view active">
+      <div class="glass-panel hero-panel">
+        <div class="hero-copy">
+          <span class="pill-tag" data-i18n="heroTag">ATLAS X+ • LIQUID GLASS</span>
+          <h1><span data-i18n="hello">أهلاً،</span> <span id="welcomeName">طالب ATLAS</span></h1>
+          <p id="welcomeMeta">تحليل حقيقي للكتب والروابط، خرائط ذهنية ومراجعات مفصلة (حوالي 10 إلى 20 صفحة شرح عند التصدير)، وتنقل سلس بين الدروس والمحفوظات.</p>
+          <div class="hero-btns">
+            <button class="glass-btn-primary" data-go="library">فتح المكتبة</button>
+            <button class="glass-btn-secondary" data-go="studio" data-i18n="goStudio">استوديو الدروس</button>
+          </div>
+        </div>
+
+        <div class="ring-wrap">
+          <svg viewBox="0 0 120 120">
+            <circle class="ring-track" cx="60" cy="60" r="52" />
+            <circle class="ring-fill" id="progressRing" cx="60" cy="60" r="52" />
+          </svg>
+          <div class="ring-center">
+            <strong id="overallProgress">0%</strong>
+            <span data-i18n="progressLabel">الإنجاز</span>
+          </div>
+        </div>
+      </div>
+
+      <section class="glass-panel quick-book-launch" aria-label="بدء تحليل كتاب">
+        <div class="quick-book-copy">
+          <span class="pill-tag">DIRECT OFFICIAL PDF</span>
+          <h2>حوّل كتابك إلى ملخصات وخرائط ذهنية</h2>
+          <p>الصق رابط PDF مباشر من مكتبة الوزارة. سيقرأ ATLAS الصفحات النصية والمصوّرة، ثم يقسم المحتوى إلى دروس.</p>
+        </div>
+        <div class="quick-book-form">
+          <label for="homeBookUrl">رابط الكتاب المباشر</label>
+          <input id="homeBookUrl" class="glass-input" type="url" dir="ltr" placeholder="https://.../StudentBook.pdf" autocomplete="url">
+          <button id="homeAnalyzeBookBtn" type="button" class="glass-btn-primary">ابدأ تحليل الكتاب <span aria-hidden="true">✦</span></button>
+          <small>يدعم روابط PDF المباشرة فقط. إذا منع خادم الوزارة الوصول، استخدم وسيط Cloudflare الموضح في README.</small>
+        </div>
+        <div class="quick-book-glow" aria-hidden="true"></div>
+      </section>
+
+      <div class="stats-grid">
+        <article class="glass-panel stat-card">
+          <span class="stat-label" data-i18n="statLessons">الدروس المحللة</span>
+          <strong id="statLessons">0</strong>
+          <small data-i18n="statLessonsSub">خرائط ومراجعات</small>
+        </article>
+        <article class="glass-panel stat-card">
+          <span class="stat-label" data-i18n="statArchive">المحفوظات</span>
+          <strong id="statArchive">0</strong>
+          <small data-i18n="statArchiveSub">خرائط بعد الاختبار</small>
+        </article>
+        <article class="glass-panel stat-card">
+          <span class="stat-label" data-i18n="statHours">ساعات المذاكرة</span>
+          <strong id="statHours">0.0</strong>
+          <small data-i18n="statHoursSub">حصص منجزة</small>
+        </article>
+        <article class="glass-panel stat-card">
+          <span class="stat-label" data-i18n="statRank">الرتبة</span>
+          <strong id="statRank" class="rank-accent">E</strong>
+          <small data-i18n="statRankSub">سلم E ← S</small>
+        </article>
+      </div>
+
+      <div class="glass-panel rank-bar-card">
+        <div class="rank-bar-top">
+          <span data-i18n="rankScale">سلم الرتب</span>
+          <span class="mono-pill" id="rankCurrentPill">رتبتك: E</span>
+        </div>
+        <div class="rank-row">
+          <div class="rank-cell" data-rank-tier="E"><b>E</b><small>&lt;40%</small></div>
+          <div class="rank-cell" data-rank-tier="D"><b>D</b><small>40%+</small></div>
+          <div class="rank-cell" data-rank-tier="C"><b>C</b><small>55%+</small></div>
+          <div class="rank-cell" data-rank-tier="B"><b>B</b><small>70%+</small></div>
+          <div class="rank-cell" data-rank-tier="A"><b>A</b><small>85%+</small></div>
+          <div class="rank-cell" data-rank-tier="S"><b>S</b><small>95%+</small></div>
+        </div>
+      </div>
+
+      <div class="glass-panel activity-card">
+        <span class="pulse-dot"></span>
+        <span id="recentActivity">جاهز للعمل. ارفع ملف PDF أو ضع رابط كتاب أو ألصق نصًا للبدء.</span>
+      </div>
+    </section>
+
+
+    <!-- INTEGRATED CURRICULUM LIBRARY -->
+    <section id="page-library" class="view">
+      <div class="page-head">
+        <span class="pill-tag">ATLAS KNOWLEDGE LIBRARY</span>
+        <h2>المكتبة الدراسية</h2>
+        <p>تنقّل من المرحلة إلى الدرس، ثم افتح الشرح والخريطة والاختبار في استوديو واحد.</p>
+      </div>
+      <div class="glass-panel pad-box library-toolbar">
+        <label><span>المرحلة والصف</span><select id="libGrade" class="glass-input"></select></label>
+        <label><span>المادة</span><select id="libSubject" class="glass-input"></select></label>
+        <label><span>الفصل الدراسي</span><select id="libTerm" class="glass-input"><option value="1">الفصل الأول</option><option value="2">الفصل الثاني</option></select></label>
+        <label class="library-search"><span>بحث داخل الفهرس</span><input id="libSearch" class="glass-input" type="search" placeholder="ابحث عن وحدة أو درس..."></label>
+      </div>
+      <div class="library-status-row">
+        <span class="mono-pill" id="libCount">الفهرس</span>
+        <span class="library-note">يعرض الكتب التي تم التحقق من مصادرها فقط؛ لا تُنشأ دروس وهمية عند غياب المصدر.</span>
+      </div>
+      <div id="libraryUnits" class="library-units"></div>
+    </section>
+
+    <!-- ANALYZER (DIRECT OFFICIAL PDF LINKS) -->
+    <section id="page-analyzer" class="view">
+      <div class="page-head">
+        <span class="pill-tag">BOOK &amp; LINK ENGINE</span>
+        <h2 data-i18n="analyzerTitle">استخراج وتحليل الكتب والروابط</h2>
+        <p data-i18n="analyzerSub">الصق رابط PDF مباشر من مكتبة الوزارة؛ سيقرأ ATLAS الكتاب كاملًا ويحوّله إلى دروس وملخصات وخرائط ذهنية.</p>
+      </div>
+
+      <div class="seg-tabs">
+        <button class="seg-tab active" data-source-tab="tab-link" data-i18n="tabLink">رابط PDF مباشر</button>
+        
+        
+      </div>
+
+      <!-- PDF File Tab -->
+      <div id="tab-file" class="source-pane glass-panel pad-box">
+        <label class="drop-zone" id="dropzone">
+          <input type="file" id="pdfInput" accept="application/pdf,.pdf,image/*" hidden />
+          <div class="drop-badge">PDF</div>
+          <strong data-i18n="dropTitle">اسحب ملف PDF هنا أو اضغط لاختياره</strong>
+          <small>استخراج سريع للنص من الصفحات المحددة داخل المتصفح</small>
+        </label>
+
+        <div id="fileRow" class="file-chip hidden">
+          <div>
+            <strong id="fileName">book.pdf</strong>
+            <small id="fileMeta">0 MB</small>
+          </div>
+          <button type="button" class="ghost-btn" id="removeFile" data-i18n="remove">إزالة</button>
+        </div>
+
+        <div class="page-range-row">
+          <label>
+            <span data-i18n="fromPage">من صفحة</span>
+            <input type="number" id="pageFrom" class="glass-input" min="1" value="1" />
+          </label>
+          <label>
+            <span data-i18n="toPage">إلى صفحة</span>
+            <input type="number" id="pageTo" class="glass-input" min="1" value="40" />
+          </label>
+          <button type="button" class="glass-btn-primary" id="analyzeBtn" disabled data-i18n="extractPdf">استخراج النص</button>
+        </div>
+      </div>
+
+      <!-- Direct URL Tab -->
+      <div id="tab-link" class="source-pane active glass-panel pad-box">
+        <label class="stack-field">
+          <span data-i18n="urlLabel">رابط PDF المباشر للكتاب</span>
+          <div class="row-gap">
+            <input type="url" id="bookUrlInput" class="glass-input" dir="ltr" placeholder="https://elearnningcontent.blob.core.windows.net/.../StudentBook.pdf" />
+            <button type="button" class="glass-btn-primary" id="fetchUrlBtn" data-i18n="fetchUrl">جلب النص</button>
+          </div>
+        </label>
+        <p class="helper-text">الصق رابطًا ينزّل ملف PDF مباشرة. يقبل ATLAS الكتب النصية والمصوّرة، ويستخدم OCR عند الحاجة ثم ينقل المحتوى إلى محرك تقسيم الدروس والتحليل.</p>
+        <div class="source-pipeline-note"><strong>مسار المعالجة:</strong> رابط PDF ← استخراج النص/OCR ← تقسيم الدروس ← شرح وملخص ← خريطة ذهنية وأسئلة.</div><div id="discoveredBookLinks" class="source-discovery-list" aria-live="polite"></div>
+      </div>
+
+      <!-- Search Open Books Tab -->
+      <div id="tab-search" class="source-pane glass-panel pad-box">
+        <div class="row-gap">
+          <input type="text" id="bookSearchInput" class="glass-input" placeholder="ابحث عن كتاب أو موضوع (مثال: Physics, Chemistry, Arabic, History)..." />
+          <button type="button" class="glass-btn-primary" id="searchBooksBtn" data-i18n="searchBtn">بحث</button>
+        </div>
+        <div id="bookResults" class="search-list">
+          <div class="muted-note">ابحث لتحميل الكتب المفتوحة وتقسيمها إلى دروس وتحليلها درسًا بدرس.</div>
+        </div>
+      </div>
+
+      <!-- Extraction Progress -->
+      <div id="pdfProgressWrap" class="glass-panel pad-box hidden top-gap">
+        <div class="row-between small-gap">
+          <span id="pdfStatus">جارٍ الاستخراج...</span>
+          <strong id="pdfPercent">0%</strong>
+        </div>
+        <div class="bar-track"><i id="pdfProgress"></i></div>
+      </div>
+
+      <!-- Extracted / Pasted Text Editor -->
+      <div class="glass-panel pad-box top-gap">
+        <div class="row-between">
+          <h3 data-i18n="extractedHeading">النص المستخرج أو الملصوق</h3>
+          <span class="mono-pill" id="charCount">0 chars</span>
+        </div>
+        <textarea id="extractedText" class="glass-input text-editor" placeholder="سيظهر هنا نص الكتاب أو الرابط، أو الصق محتوى الدرس مباشرة..."></textarea>
+        <div class="row-gap top-gap">
+          <button type="button" class="glass-btn-primary" id="sendToStudio" disabled data-i18n="startLessonAnalysis">تحليل الدرس الآن ✦</button>
+          <button type="button" class="ghost-btn" id="clearText" data-i18n="clear">مسح</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- STUDIO (LESSON-BY-LESSON MIND MAP + DETAILED EXPLANATION + 10-20 PAGE PDF + QUIZ -> ARCHIVE) -->
+    <section id="page-studio" class="view">
+      <div class="page-head">
+        <div class="studio-top-flex">
+          <div>
+            <span class="pill-tag">LESSON-BY-LESSON STUDIO</span>
+            <h2 id="currentLessonTitle" data-i18n="studioTitle">استوديو الخرائط والمراجعة</h2>
+            <p id="studioSourceLabel">يُحلّل درسًا واحدًا في كل مرة ويعرض خريطته الذهنية وشرحه المفصل وأسئلته.</p>
+          </div>
+          <div class="stepper-group">
+            <button type="button" class="glass-btn-secondary" id="prevLessonBtn" disabled data-i18n="prevLesson">← الدرس السابق</button>
+            <span class="mono-pill" id="lessonCounter">الدرس 0 / 0</span>
+            <button type="button" class="glass-btn-secondary" id="nextLessonBtn" disabled data-i18n="nextLesson">الدرس التالي →</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Action Bar -->
+      <div class="glass-panel action-bar">
+        <div class="action-copy">
+          <strong id="lessonStatusTag">بانتظار تحليل الدرس</strong>
+          <small id="lessonSubHint">تصدير PDF يُنسّق الخريطة الذهنية والشرح المفصل في نحو 10 إلى 20 صفحة شرح قابلة للحفظ PDF.</small>
+        </div>
+        <div class="row-gap wrap-gap">
+          <button type="button" class="glass-btn-secondary" id="downloadLessonPdfBtn" disabled data-i18n="exportPdf">تنزيل الخريطة والشرح PDF</button>
+          <button type="button" class="glass-btn-primary" id="startQuiz" disabled data-i18n="startQuizBtn">اختبار</button>
+        </div>
+      </div>
+
+      <!-- Main Mind Map & Detailed Explanation Grid -->
+      <div class="studio-grid">
+        <article class="glass-panel pad-box">
+          <div class="row-between">
+            <h3 data-i18n="mindMapTitle">الخريطة الذهنية للدرس</h3>
+            <span class="mono-pill" id="lessonMapBadge">خريطة تفاعلية</span>
+          </div>
+          
+          <div class="row-gap wrap-gap" id="mindMapToolbar" style="margin-top:8px;">
+            <button type="button" class="ghost-btn" id="mmZoomIn">+</button>
+            <button type="button" class="ghost-btn" id="mmZoomOut">-</button>
+            <button type="button" class="ghost-btn" id="mmResetView">إعادة ضبط</button>
+            <button type="button" class="ghost-btn" id="mmExportSvg">تصدير SVG</button>
+            <input type="search" id="mmSearchInput" class="glass-input" placeholder="ابحث عن مفهوم في الخريطة..." style="max-width:220px;padding:6px 10px;" />
+          </div>
+          <div id="mmNodeInspector" class="helper-text" style="margin-top:8px;">اضغط على أي عقدة في الخريطة لعرض شرحها أو طيّ فروعها.</div>
+
+          <div id="mindMap" class="mindmap-canvas">
+            <div class="muted-note">ستظهر هنا الخريطة الذهنية للدرس الحالي بفروع واضحة وقابلة للطي.</div>
+          </div>
+        </article>
+
+        <article class="glass-panel pad-box">
+          <div class="row-between">
+            <h3 data-i18n="reviewTitle">ملخص وشرح مفصل للدرس</h3>
+            <span class="mono-pill" id="reviewDepthBadge">شرح تفصيلي</span>
+          </div>
+          <div id="summaryContent" class="explanation-box">لم يتم تحليل درس بعد.</div>
+        </article>
+
+        <article class="glass-panel pad-box">
+          <h3 data-i18n="pointsTitle">النقاط والمفاهيم الأساسية</h3>
+          <ul id="keyPointsContent" class="points-list">
+            <li class="muted-note">ستظهر هنا العناصر والقوانين والمفاهيم الأساسية للدرس الحالي.</li>
+          </ul>
+        </article>
+
+        <article class="glass-panel pad-box">
+          <h3 data-i18n="questionsTitle">أسئلة وشرح الإجابات</h3>
+          <div id="expectedQuestions" class="qa-stack">لا توجد أسئلة بعد.</div>
+        </article>
+      </div>
+
+      <!-- Quiz Panel -->
+      <div id="quizPanel" class="glass-panel pad-box hidden top-gap">
+        <div class="row-between">
+          <span id="quizQuestionNo">1 / 5</span>
+          <span id="quizHearts" class="hearts">♥ ♥ ♥</span>
+          <span class="mono-pill" id="quizTimer">25s</span>
+        </div>
+        <div class="bar-track top-gap"><i id="quizBar"></i></div>
+        <h3 id="quizQuestion" class="quiz-q-title"></h3>
+        <div id="quizAnswers" class="quiz-options"></div>
+        <div id="quizFeedback" class="feedback-text"></div>
+        <button type="button" class="glass-btn-primary hidden" id="nextQuestion">التالي</button>
+      </div>
+
+      <!-- Archive Section (Maps moved here automatically when clicking "اختبار") -->
+      <div class="glass-panel pad-box top-gap">
+        <div class="row-between">
+          <div>
+            <h3 data-i18n="archiveTitle">المحفوظات (الخرائط المحفوظة بعد بدء الاختبار)</h3>
+            <small class="helper-text">عند الضغط على «اختبار»، تُنقل خريطة الدرس الحالي إلى المحفوظات تلقائيًا ويمكنك استعراضها أو تنزيلها PDF.</small>
+          </div>
+          <span class="mono-pill" id="archiveBadgeCount">0 محفوظات</span>
+        </div>
+        <div id="archiveList" class="archive-grid top-gap">
+          <div class="muted-note">لا توجد خرائط في المحفوظات بعد.</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SCHEDULE -->
+    <section id="page-schedule" class="view">
+      <div class="page-head">
+        <span class="pill-tag">STUDY PLANNER</span>
+        <h2 data-i18n="scheduleTitle">جدول المذاكرة الأسبوعي</h2>
+        <p data-i18n="scheduleSub">إدارة حصص المذاكرة وحساب ساعات الإنجاز.</p>
+      </div>
+
+      <div class="schedule-layout">
+        <form id="sessionForm" class="glass-panel pad-box stack-form">
+          <h3 data-i18n="addSession">إضافة حصة</h3>
+          <label>
+            <span data-i18n="subject">المادة</span>
+            <select id="subjectSelect" class="glass-input"></select>
+          </label>
+          <label>
+            <span data-i18n="topic">الموضوع</span>
+            <input type="text" id="sessionTitle" class="glass-input" placeholder="مثال: شرح ومراجعة الدرس الأول" required />
+          </label>
+          <div class="two-cols">
+            <label>
+              <span data-i18n="day">اليوم</span>
+              <select id="daySelect" class="glass-input"></select>
+            </label>
+            <label>
+              <span data-i18n="time">الوقت</span>
+              <input type="time" id="timeSelect" class="glass-input" value="18:00" />
+            </label>
+          </div>
+          <label>
+            <span data-i18n="duration">المدة (دقيقة)</span>
+            <select id="durationSelect" class="glass-input">
+              <option value="30">30 دقيقة</option>
+              <option value="45">45 دقيقة</option>
+              <option value="60" selected>60 دقيقة</option>
+              <option value="90">90 دقيقة</option>
+              <option value="120">120 دقيقة</option>
+            </select>
+          </label>
+          <button type="submit" class="glass-btn-primary full-w" data-i18n="saveSession">إضافة للجدول</button>
+        </form>
+
+        <div class="glass-panel pad-box">
+          <div class="row-between">
+            <h3 data-i18n="weeklySchedule">جدول الأسبوع</h3>
+            <span class="mono-pill" id="sessionCount">0 حصص</span>
+          </div>
+          <div id="weekList"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SETTINGS -->
+    <section id="page-settings" class="view">
+      <div class="page-head">
+        <span class="pill-tag">AI &amp; SYSTEM</span>
+        <h2 data-i18n="settingsTitle">الإعدادات والذكاء الاصطناعي</h2>
+        <p data-i18n="settingsSub">يعمل تلقائيًا بدون مفتاح أو بمفتاح Gemini / OpenRouter / Groq.</p>
+      </div>
+
+      <div class="settings-grid">
+        <div class="glass-panel pad-box stack-form">
+          <div class="row-between">
+            <h3 data-i18n="aiHeading">محرك الذكاء الاصطناعي</h3>
+            <span class="status-pill online" id="geminiStatusBadge">محمي داخل صفحة الأدمن</span>
+          </div>
+          <p class="helper-text">مفتاح الذكاء الاصطناعي وإدارة المحرك محميان بالكامل داخل <strong>صفحة الأدمن</strong> بباسوورد خاص بك.</p>
+          <div class="row-gap wrap-gap">
+            <button type="button" class="glass-btn-primary" id="settingsOpenAdminBtn">الدخول إلى صفحة الأدمن 🔒</button>
+          </div>
+        </div>
+
+        <form id="profileForm" class="glass-panel pad-box stack-form">
+          <h3 data-i18n="profileHeading">الملف الشخصي</h3>
+          <label>
+            <span data-i18n="studentName">الاسم</span>
+            <input type="text" id="studentName" class="glass-input" />
+          </label>
+          <div class="two-cols">
+            <label>
+              <span data-i18n="schoolYear">الصف</span>
+              <select id="schoolYear" class="glass-input">
+                <option>الصف الأول الثانوي</option>
+                <option>الصف الثاني الثانوي</option>
+                <option selected>الصف الثالث الثانوي</option>
+                <option>المرحلة الجامعية</option>
+              </select>
+            </label>
+            <label>
+              <span data-i18n="track">الشعبة</span>
+              <select id="track" class="glass-input">
+                <option>عام - علمي</option>
+                <option>عام - أدبي</option>
+                <option>أزهري - علمي</option>
+                <option>أزهري - أدبي</option>
+              </select>
+            </label>
+          </div>
+          <button type="submit" class="glass-btn-primary" data-i18n="saveProfile">حفظ البيانات</button>
+        </form>
+
+        <div class="glass-panel pad-box stack-form">
+          <h3 data-i18n="backupHeading">البيانات</h3>
+          <div class="row-gap wrap-gap">
+            <button type="button" class="glass-btn-secondary" id="exportData" data-i18n="exportData">تصدير (JSON)</button>
+            <button type="button" class="ghost-btn danger-text" id="resetData" data-i18n="resetData">إعادة ضبط</button>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- PROTECTED ADMIN PAGE (#page-admin) -->
+    <section id="page-admin" class="view">
+      <div class="page-head">
+        <div class="studio-top-flex">
+          <div>
+            <span class="pill-tag">ADMIN CONTROL ROOM • PROTECTED</span>
+            <h2>صفحة الأدمن والتحكم بالموقع</h2>
+            <p>إعدادات محلية وسجل هذا المتصفح. تنبيه: GitHub Pages لا يوفر مصادقة خادمية أو أسرارًا خاصة.</p>
+          </div>
+          <div class="row-gap wrap-gap">
+            <button type="button" class="glass-btn-secondary" id="lockAdminBtn">قفل الصفحة 🔒</button>
+            <button type="button" class="ghost-btn" data-go="dashboard">العودة للرئيسية</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Password Gate View inside Admin Page -->
+      <div id="adminLockView" class="glass-panel pad-box admin-gate-card">
+        <span class="pill-tag">ADMIN PASSWORD GATE</span>
+        <h3 style="margin-top:10px;">أدخل باسوورد الأدمن للدخول</h3>
+        <p class="helper-text" id="adminGateHint">أنشئ كلمة مرور قوية لأول استخدام. يتم اشتقاق بصمتها محليًا باستخدام PBKDF2، لكن هذا القفل لا يعادل تسجيل دخول على خادم.</p>
+
+        <form id="adminUnlockForm" class="stack-form" style="margin-top:12px;">
+          <label>
+            <span>باسوورد الأدمن</span>
+            <input type="password" id="adminPasswordInput" class="glass-input" dir="ltr" placeholder="أدخل باسوورد الأدمن..." autocomplete="current-password" required />
+          </label>
+          <div class="row-gap wrap-gap">
+            <button type="submit" class="glass-btn-primary">دخول صفحة الأدمن</button>
+          </div>
+        </form>
+
+        <div id="adminFirstSetupBox" class="admin-setup-box hidden">
+          <strong>تعيين باسوورد خاص بك لأول مرة:</strong>
+          <div class="row-gap" style="margin-top:8px;">
+            <input type="password" id="newAdminPassInput" class="glass-input" dir="ltr" placeholder="اكتب كلمة مرور قوية (8 أحرف فأكثر)..." />
+            <button type="button" class="glass-btn-secondary" id="setInitialAdminPassBtn">حفظ الباسوورد</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Unlocked Admin Dashboard -->
+      <div id="adminUnlockedView" class="hidden">
+        <!-- Traffic & Site Analytics -->
+        <div class="stats-grid">
+          <article class="glass-panel stat-card">
+            <span class="stat-label">إجمالي مرات الدخول</span>
+            <strong id="adminVisitsTotal">0</strong>
+            <small>سجل فتح الموقع</small>
+          </article>
+          <article class="glass-panel stat-card">
+            <span class="stat-label">زوار فريدون (أجهزة)</span>
+            <strong id="adminUniqueDevices">1</strong>
+            <small>معرّف جهاز / متصفح</small>
+          </article>
+          <article class="glass-panel stat-card">
+            <span class="stat-label">الدروس المؤرشفة</span>
+            <strong id="adminArchivedCount">0</strong>
+            <small>خرائط في المحفوظات</small>
+          </article>
+          <article class="glass-panel stat-card">
+            <span class="stat-label">حالة مفتاح AI</span>
+            <strong id="adminKeyStateLabel" class="rank-accent" style="font-size:18px;">مجاني</strong>
+            <small id="adminKeyMaskLabel">لا يوجد مفتاح خارجي</small>
+          </article>
+        </div>
+
+        <div class="settings-grid top-gap">
+          <!-- Protected AI Key Vault -->
+          <div class="glass-panel pad-box stack-form">
+            <div class="row-between">
+              <h3>خزنة مفتاح الذكاء الاصطناعي (AI Key)</h3>
+              <span class="status-pill online" id="adminAiStatusChip">جاهز</span>
+            </div>
+            <p class="helper-text">مفتاح AI يبقى في ذاكرة الجلسة الحالية فقط ولا يُحفظ في التخزين الدائم. سيُمسح عند إغلاق الجلسة. لا تستخدم مفتاحًا حساسًا على موقع ثابت عام؛ حماية الواجهة محلية وليست صلاحيات خادمية.</p>
+
+            <div class="row-gap">
+              <input type="password" id="geminiKey" class="glass-input" dir="ltr" placeholder="AIzaSy... أو sk-or-... أو gsk_..." />
+              <button type="button" class="glass-btn-primary" id="saveGeminiKey">حفظ المفتاح</button>
+            </div>
+
+            <div class="row-gap wrap-gap">
+              <button type="button" class="ghost-btn" id="toggleKeyVisibilityBtn">إظهار / إخفاء المفتاح</button>
+              <button type="button" class="glass-btn-secondary" id="testGeminiBtn">اختبار الاتصال</button>
+              <button type="button" class="ghost-btn danger-text" id="clearGeminiKey">إزالة المفتاح</button>
+            </div>
+
+            <div class="quick-links-row">
+              <a href="https://aistudio.google.com/apikey" target="_blank" rel="noopener" class="glass-link">Google AI Studio ↗</a>
+              <a href="https://openrouter.ai/keys" target="_blank" rel="noopener" class="glass-link">OpenRouter ↗</a>
+            </div>
+          </div>
+
+          <!-- Change Admin Password -->
+          <form id="changeAdminPassForm" class="glass-panel pad-box stack-form">
+            <h3>تغيير باسوورد الأدمن</h3>
+            <p class="helper-text">حدّث باسوورد الدخول لصفحة الأدمن في أي وقت لحماية المفاتيح والإحصائيات.</p>
+            <label>
+              <span>الباسوورد الجديد</span>
+              <input type="password" id="changeAdminPassInput" class="glass-input" dir="ltr" placeholder="كلمة مرور جديدة (8 أحرف فأكثر)..." required />
+            </label>
+            <button type="submit" class="glass-btn-primary">تحديث باسوورد الأدمن</button>
+          </form>
+        </div>
+
+        <!-- Site Info & Recent Access Log -->
+        <div class="settings-grid top-gap">
+          <div class="glass-panel pad-box stack-form">
+            <h3>معلومات الموقع والنظام</h3>
+            <ul class="points-list" id="adminSiteInfoList"></ul>
+          </div>
+
+          <div class="glass-panel pad-box stack-form">
+            <div class="row-between">
+              <h3>سجل الدخول الأخير</h3>
+              <button type="button" class="ghost-btn danger-text" id="clearVisitLogBtn">مسح السجل</button>
+            </div>
+            <div id="adminVisitLog" class="qa-stack"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Floating Liquid Glass Dock -->
+  <nav class="floating-dock" aria-label="التنقل الرئيسي">
+    <div class="dock-pill" id="dockIndicator"></div>
+
+    <button type="button" class="dock-item active" data-page="dashboard">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><rect x="3" y="3" width="7" height="7" rx="2"/><rect x="14" y="3" width="7" height="7" rx="2"/><rect x="3" y="14" width="7" height="7" rx="2"/><rect x="14" y="14" width="7" height="7" rx="2"/></svg>
+      <span data-i18n="navDash">الرئيسية</span>
+    </button>
+
+    <button type="button" class="dock-item" data-page="library">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+      <span data-i18n="navBooks">الكتب</span>
+    </button>
+
+    <button type="button" class="dock-item" data-page="analyzer">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h8"/></svg>
+      <span>حلّل كتاب</span>
+    </button>
+
+    <button type="button" class="dock-item" data-page="studio">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M12 2v4m0 12v4M4.93 4.93l2.83 2.83m8.48 8.48 2.83 2.83M2 12h4m12 0h4M4.93 19.07l2.83-2.83m8.48-8.48 2.83-2.83"/></svg>
+      <span data-i18n="navStudio">الدروس</span>
+    </button>
+
+    <button type="button" class="dock-item" data-page="schedule">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><rect x="3" y="4" width="18" height="18" rx="3"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
+      <span data-i18n="navPlan">الجدول</span>
+    </button>
+
+    <button type="button" class="dock-item" data-page="settings">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9c.26.6.85 1 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+      <span data-i18n="navSettings">الإعدادات</span>
+    </button>
+  </nav>
+
+  <!-- Toast & Result Modal -->
+  <div id="toast" class="toast-box"></div>
+
+  <div id="celebration" class="modal-layer hidden">
+    <div class="glass-panel modal-card">
+      <div class="modal-rank" id="resultRankBadge">S</div>
+      <h2 id="resultTitle">نتيجة الاختبار</h2>
+      <p id="resultText"></p>
+      <button type="button" class="glass-btn-primary" id="closeCelebration">متابعة</button>
+    </div>
+  </div>
+
+  <script src="curriculum-data.js" defer></script>\n  <script src="atlas-config.js" defer></script>
+  <script src="app.js" defer></script>
+</body>
+</html>
